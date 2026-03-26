@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments | Aetheria Luxe</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        form { max-width: 600px; margin: 40px auto; background: var(--glass); padding: 40px; border-radius: 10px; border: 1px solid var(--glass-border); }
+        .form-group { margin-bottom: 20px; }
+        label { display: block; margin-bottom: 8px; font-size: 0.9rem; color: var(--gold); }
+        input, textarea, select { width: 100%; padding: 12px; background: rgba(0,0,0,0.5); border: 1px solid var(--glass-border); color: white; border-radius: 5px; }
+        input:focus { border-color: var(--gold); outline: none; }
+    </style>
+</head>
+<body>
+    <div class="marquee-container">
+        <div class="marquee-content">Loading...</div>
+    </div>
+
+    <nav>
+        <div class="logo"><a href="index.html">Aetheria Luxe</a></div>
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Showcase</a></li>
+            <li><a href="trustees.html">Trustees</a></li>
+            <li><a href="appointments.html">Appointments</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="dom.html">DOM Structure</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2 style="text-align: center;">Book An Appointment</h2>
+        <p style="text-align: center; color: #888;">Experience personalized couture at our private atelier.</p>
+        
+        <form id="bookingForm">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required placeholder="Your legal name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required placeholder="contact@example.com">
+            </div>
+            <div class="form-group">
+                <label for="service">Interested Service</label>
+                <select id="service">
+                    <option>Couture Fitting</option>
+                    <option>Wedding Consultation</option>
+                    <option>Exclusive Preview</option>
+                    <option>General Inquiry</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" rows="4" placeholder="How can we help you?"></textarea>
+            </div>
+            <button type="submit" class="btn" style="width: 100%;">Confirm Request</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aetheria Luxe Fashion House.</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
