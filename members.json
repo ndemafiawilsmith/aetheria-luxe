@@ -1,17 +1,7 @@
 [
-  {"name": "Ndemafia Wilsmith", "role": "Group Leader & Chairman", "image": "assets/trustee1.png"},
-  {"name": "Benshak Tuna", "role": "Creative Director", "image": "assets/trustee2.png"},
-  {"name": "Martins Peter Ushahemba", "role": "Lead Stylist", "image": "assets/trustee3.png"},
-  {"name": "Leramoh Moses", "role": "Executive Director", "image": "assets/trustee4.png"},
-  {"name": "Ahmed umar rebe", "role": "Brand Strategist", "image": "assets/trustee5.png"},
-  {"name": "PAULISON BENITA OLUOMA", "role": "Marketing Head", "image": "assets/trustee6.png"},
-  {"name": "Joshua onwuka chidera", "role": "Operations Manager", "image": "assets/trustee7.png"},
-  {"name": "Emmanuel Wogundu", "role": "Public Relations", "image": "assets/trustee8.png"},
-  {"name": "Jubril Zakari", "role": "Design Architect", "image": "assets/trustee9.png"},
-  {"name": "Muhammad Yunusa", "role": "Strategy Director", "image": "assets/trustee10.png"},
-  {"name": "Kabir Dalhat Said", "role": "Security & Logistics", "image": "assets/trustee11.png"},
-  {"name": "Khadija mande faru", "role": "Couture Specialist", "image": "assets/trustee12.png"},
-  {"name": "Rowland orji", "role": "International Relations", "image": "assets/trustee13.png"},
-  {"name": "Adeshina Adebayo Victor", "role": "Innovation Lead", "image": "assets/trustee14.png"},
-  {"name": "Wisdom Duza", "role": "Legal Counsel", "image": "assets/trustee15.png"}
+  {"name": "Wilsmith Ndemafia", "role": "Creator", "image": "assets/profile.png"},
+  {"name": "Martins Ushahemba Peter", "role": "Lead Stylist", "image": "assets/Martins_Ushahemba.jpg"},
+  {"name": "Khadija Mande Faru", "role": "Couture Specialist", "image": "assets/trustee12.png"},
+  {"name": "Wisdom Duza", "role": "Legal Counsel", "image": "assets/trustee15.png"},
+  {"name": "Rowland Orji", "role": "International Relations", "image": "assets/Rowland_Orji.jpeg"}
 ]
